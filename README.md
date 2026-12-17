@@ -59,6 +59,7 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1000" height="672" alt="Screenshot 2026-12-17 213455" src="https://github.com/user-attachments/assets/b6e8d6ff-6fe9-4490-9db7-ee0740b6874a" />
 
 
 ### Name:  Roshini M
